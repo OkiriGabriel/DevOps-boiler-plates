@@ -1,0 +1,78 @@
+# Local secrets and machine-specific config
+.env
+.env.*
+!.env.example
+!config.example.env
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+id_ecdsa
+*_rsa
+*_ed25519
+*_ecdsa
+authorized_keys
+known_hosts
+kubeconfig
+*.kubeconfig
+
+# Backup and editor leftovers
+*~
+*.bak
+*.orig
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and crash dumps
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local data directories that install scripts may create
+/opt/
+data/
+*-data/
+
+# Terraform (if you generate state next to modules)
+**/.terraform/
+**/.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ansible
+*.retry
+
+# Language / runtime leftovers
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.envrc
+.rbenv/
+.bundle/
+vendor/bundle/
+
+# IDE / editor
+.idea/
+.vscode/
+*.code-workspace
+*.iml
+
+# OS / package manager caches
+.cache/
+.npm/
+.pip/
+.local/
